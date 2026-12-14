@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jjhh7777.github.io/daily-benefits/sitemap.xml

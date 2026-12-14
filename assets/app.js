@@ -19,11 +19,11 @@
   const KST = "Asia/Seoul";
 
   function kstParts(date) {
-    const fmt = new Intl.DateTimeFormat("en-CA", {
+    const parts = new Intl.DateTimeFormat("en-US", {
       timeZone: KST, year: "numeric", month: "2-digit", day: "2-digit"
-    });
-    const [y, m, d] = fmt.format(date).split("-").map(Number);
-    return { y, m, d };
+    }).formatToParts(date);
+    const get = (type) => Number((parts.find((p) => p.type === type) || {}).value);
+    return { y: get("year"), m: get("month"), d: get("day") };
   }
 
   function dayIndex(iso) {
@@ -118,7 +118,7 @@
       .filter((ev) => {
         const dl = deadlineInfo(ev);
         if (dl.kind === "expired") return false;
-        if (state.filter === "urgent") return dl.kind === "urgent" || dl.kind === "soon";
+        if (state.filter === "urgent") return dl.kind === "urgent";
         if (state.filter === "survey" || state.filter === "benefit") return ev.category === state.filter;
         return true;
       })
@@ -168,12 +168,9 @@
       const data = await res.json();
       events = Array.isArray(data.events) ? data.events : [];
       const total = events.filter((ev) => deadlineInfo(ev).kind !== "expired").length;
-      const urgent = events.filter((ev) => {
-        const k = deadlineInfo(ev).kind;
-        return k === "urgent" || k === "soon";
-      }).length;
+      const urgent = events.filter((ev) => deadlineInfo(ev).kind === "urgent").length;
       updatedEl.textContent =
-        `기준일 ${fmtUpdated(data.updatedAt)} · 진행 중 ${total}건 · 이번 주 마감 ${urgent}건`;
+        `기준일 ${fmtUpdated(data.updatedAt)} · 진행 중 ${total}건 · 3일 내 마감 ${urgent}건`;
       render();
     } catch (err) {
       updatedEl.textContent = "목록을 불러오지 못했습니다.";

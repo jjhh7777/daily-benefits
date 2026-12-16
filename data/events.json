@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:55:00+09:00",
+  "updatedAt": "2026-12-16T10:45:00+09:00",
   "timezone": "Asia/Seoul",
   "notice": "각 항목의 기간·경품·대상은 주최 기관 공고를 기준으로 정리했습니다. 응모 전 공식 공고에서 최종 확인하세요.",
   "events": [
@@ -16,7 +16,10 @@
       "announce": "12월 중 개별 문자 발송",
       "url": "https://www.ggc.go.kr/site/regional/communicate/view/19554",
       "applyUrl": "https://forms.gle/L1A6bg9aBXJNwwRL8",
-      "conditions": ["로그인 없이 참여", "약 5~10분"],
+      "conditions": [
+        "로그인 없이 참여",
+        "약 5~10분"
+      ],
       "note": "생활역량·AI역량 문항이 많아 10분 이상 걸릴 수 있습니다."
     },
     {
@@ -32,7 +35,10 @@
       "announce": "2026-12-24",
       "url": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
       "applyUrl": "https://forms.gle/qBqAYrDdLrEm7ANK9",
-      "conditions": ["로그인 없이 참여", "구글폼"],
+      "conditions": [
+        "로그인 없이 참여",
+        "구글폼"
+      ],
       "note": "당첨 인원이 300명으로 많은 편입니다."
     },
     {
@@ -48,7 +54,11 @@
       "announce": "공고 미기재(당첨자 개별 안내)",
       "url": "https://www.grtc.co.kr/subway/poll/poll136",
       "applyUrl": "https://www.grtc.co.kr/subway/poll/poll136",
-      "conditions": ["로그인 없이 참여", "약 3분", "누리집 자체 설문"],
+      "conditions": [
+        "로그인 없이 참여",
+        "약 3분",
+        "누리집 자체 설문"
+      ],
       "note": "개인정보(이름·전화번호)는 선택 항목이지만, 미입력 시 경품 추첨에서 제외됩니다."
     },
     {
@@ -64,7 +74,11 @@
       "announce": "2026-12-23 개별 통지",
       "url": "https://www.koreajobworld.or.kr/boardView.do?bid=1&idx=56310&mid=42",
       "applyUrl": "https://forms.gle/MuyzeYMAJNfoFamU7",
-      "conditions": ["로그인 없이 참여", "약 5분", "구글폼"],
+      "conditions": [
+        "로그인 없이 참여",
+        "약 5분",
+        "구글폼"
+      ],
       "note": "주관식 2문항(사이트 구성·통합예약시스템 의견)이 필수입니다."
     },
     {
@@ -80,7 +94,11 @@
       "announce": "2026-12-24 11:00",
       "url": "https://campaign.daum-kg.net/2026sse/",
       "applyUrl": "https://campaign.daum-kg.net/2026sse/",
-      "conditions": ["로그인 없이 참여", "퀴즈 5문항", "당첨 인원 360명"],
+      "conditions": [
+        "로그인 없이 참여",
+        "퀴즈 5문항",
+        "당첨 인원 360명"
+      ],
       "note": "능력고사 외에 타입테스트·퍼즐 코스도 같은 캠페인에서 운영됩니다."
     },
     {
@@ -96,7 +114,11 @@
       "announce": "2026-12-30 경기도청 이벤트 소식 게시",
       "url": "https://www.gg.go.kr/myggd_hot/user/event26.do",
       "applyUrl": "https://www.gg.go.kr/myggd_hot/user/event26.do",
-      "conditions": ["뉴스레터 구독 필요", "매주 화요일 새 퀴즈", "네이버폼 응모"],
+      "conditions": [
+        "뉴스레터 구독 필요",
+        "매주 화요일 새 퀴즈",
+        "네이버폼 응모"
+      ],
       "note": "4주차 퀴즈는 12월 15일(화) 공개. 지난 호 본문의 숨은 글자를 모아 초성 암호를 풀어야 합니다."
     },
     {
@@ -112,7 +134,10 @@
       "announce": "2026-12-23 (포털 퀴즈이벤트 게시)",
       "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
       "applyUrl": "https://www.mediastat.or.kr/kor/event/EventPage.html",
-      "conditions": ["로그인 없이 참여", "OX 1문항"],
+      "conditions": [
+        "로그인 없이 참여",
+        "OX 1문항"
+      ],
       "note": "힌트는 포털 통계시각화 > 대시보드에서 확인할 수 있습니다."
     },
     {
@@ -128,7 +153,10 @@
       "announce": "다음 호 웹진 게시",
       "url": "https://www.kead-webzine.or.kr/2026/vol380/pc/sub_03_04.html",
       "applyUrl": "https://www.kead-webzine.or.kr/2026/vol380/pc/sub_03_04.html",
-      "conditions": ["로그인 없이 참여", "웹진 열람 필요"],
+      "conditions": [
+        "로그인 없이 참여",
+        "웹진 열람 필요"
+      ],
       "note": "정답은 12월호 기사 안에 있습니다."
     },
     {
@@ -144,7 +172,10 @@
       "announce": "2026-12-31 17:00",
       "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
       "applyUrl": "https://www.npswebzine.kr/html/vol206/event-03.php",
-      "conditions": ["웹진 열람 필요", "OX 3문항"],
+      "conditions": [
+        "웹진 열람 필요",
+        "OX 3문항"
+      ],
       "note": "웹진 이벤트 4종 중복 당첨은 불가합니다."
     },
     {
@@ -160,7 +191,10 @@
       "announce": "2026-12-31 17:00",
       "url": "https://www.npswebzine.kr/html/vol206/event-02.php",
       "applyUrl": "https://www.npswebzine.kr/html/vol206/event-02.php",
-      "conditions": ["웹진 열람 필요", "초성 1문항"],
+      "conditions": [
+        "웹진 열람 필요",
+        "초성 1문항"
+      ],
       "note": "OX 퀴즈와 함께 응모해도 중복 당첨은 되지 않습니다."
     },
     {
@@ -176,72 +210,11 @@
       "announce": "공고 미기재(개별 통지)",
       "url": "https://happyedu.moe.go.kr/happy/bbs/selectHappyNotice.do?bbsId=BBSMSTR_000000005200&nttId=14918",
       "applyUrl": "https://happyedu.moe.go.kr/",
-      "conditions": ["웹진 열람 필요", "빈칸 1문항"],
+      "conditions": [
+        "웹진 열람 필요",
+        "빈칸 1문항"
+      ],
       "note": "겨울호 표지 기사의 빈칸을 채워 제출하는 방식입니다."
-    },
-    {
-      "id": "gimpo-culture-ggee-2026",
-      "title": "2026 문화G기 시민참여 만족도 조사",
-      "org": "김포문화재단",
-      "category": "survey",
-      "region": "경기 김포",
-      "prize": "스타벅스 커피쿠폰 1만원권 40명 추첨",
-      "target": "김포시민 누구나",
-      "startDate": "2026-12-01",
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "announce": "2026-12-17 재단 블로그·개별 문자",
-      "url": "https://pf.kakao.com/_fTEAK",
-      "applyUrl": "https://pf.kakao.com/_fTEAK",
-      "conditions": ["인스타그램 팔로우·댓글 필요", "김포시민 대상"],
-      "note": "설문 제출과 함께 이벤트 게시물에 '참여 완료' 댓글을 남겨야 참여로 인정됩니다."
-    },
-    {
-      "id": "publicdesign-2026-survey",
-      "title": "공공디자인 종합정보시스템 이용자 만족도 설문조사",
-      "org": "한국공예디자인문화진흥원",
-      "category": "survey",
-      "region": "전국",
-      "prize": "투썸플레이스 커피 쿠폰 50명",
-      "target": "누구나",
-      "startDate": "2026-11-15",
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "announce": "2026-12-21 (공고 표기 기준)",
-      "url": "https://www.publicdesign.kr/brd/board/767/L/menu/1157?bbIdx=1357&brdType=R&searchField=&searchText=&thisPage=1",
-      "applyUrl": "https://www.publicdesign.kr/",
-      "conditions": ["로그인 없이 참여", "약 6분"],
-      "note": "공고에 발표일이 '2025.12.21'로 잘못 적혀 있습니다. 2026-12-21로 보입니다."
-    },
-    {
-      "id": "cwcf-culturenuri-quiz-2026-12",
-      "title": "웹진 《문화누리》 12월호 오픈북 퀴즈",
-      "org": "창원문화재단",
-      "category": "survey",
-      "region": "전국",
-      "prize": "커피 쿠폰 5명 추첨",
-      "target": "누구나",
-      "startDate": "2026-11-30",
-      "deadline": "2026-12-15T17:00:00+09:00",
-      "announce": "당첨자 개별 연락",
-      "url": "https://webzine.cwcf.or.kr/webzine/index.do",
-      "applyUrl": "https://webzine.cwcf.or.kr/webzine/index.do",
-      "conditions": ["웹진 열람 필요", "퀴즈 4문항"],
-      "note": "마감이 오후 5시로 이른 편입니다. 정답은 12월호 기사 안에 있습니다."
-    },
-    {
-      "id": "koddi-disability-stats-quiz-2026-11",
-      "title": "장애통계데이터포털 11월 방문자 참여 퀴즈",
-      "org": "한국장애인개발원",
-      "category": "survey",
-      "region": "전국",
-      "prize": "모바일 상품권 5천원 70명 추첨",
-      "target": "누구나",
-      "startDate": "2026-11-18",
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "announce": "2026-12-16 개별 문자",
-      "url": "https://www.koddi.or.kr/bbs/notice01_view.jsp?brdNum=7431013",
-      "applyUrl": "https://koddi.or.kr/stat/",
-      "conditions": ["로그인 없이 참여", "누리집 자체 퀴즈"],
-      "note": "포털의 '알림 > 통계 퀴즈' 메뉴에서 참여합니다."
     },
     {
       "id": "goodprice-2026-survey",
@@ -256,7 +229,10 @@
       "announce": "공고 미기재(개별 통지)",
       "url": "https://www.goodprice.go.kr/cmnt/boardList.do?bbsId=BBSCTT_00101",
       "applyUrl": "https://www.goodprice.go.kr/",
-      "conditions": ["로그인 없이 참여", "구글폼"],
+      "conditions": [
+        "로그인 없이 참여",
+        "구글폼"
+      ],
       "note": "착한가격업소 이용 경험이 없어도 응답할 수 있습니다."
     },
     {
@@ -272,7 +248,10 @@
       "announce": "조사 종료 후 당첨자 개별 연락",
       "url": "https://ggtour.or.kr/gto/notice/notice/8a333cb4-a147-482b-9408-4afc573267bd?type=NOTI_NOTICE",
       "applyUrl": "https://ggtourstat26.vercel.app/",
-      "conditions": ["로그인 없이 참여", "약 6분"],
+      "conditions": [
+        "로그인 없이 참여",
+        "약 6분"
+      ],
       "note": "통계자료를 몰라도 응답할 수 있고 정답은 없습니다."
     },
     {
@@ -288,7 +267,10 @@
       "announce": "2026-12-21 경품 발송(개별)",
       "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000027&dataSid=37204&menuCd=DOM_000000105001001000",
       "applyUrl": "https://m.site.naver.com/2mstw",
-      "conditions": ["로그인 없이 참여", "후보 15개 중 3개 선택"],
+      "conditions": [
+        "로그인 없이 참여",
+        "후보 15개 중 3개 선택"
+      ],
       "note": "QR 링크로 접속하면 모바일에서 바로 투표할 수 있습니다."
     },
     {
@@ -304,7 +286,10 @@
       "announce": "2026-12-30 당첨자 게시",
       "url": "https://www.ggc.go.kr/site/regional/communicate/view/19630",
       "applyUrl": "https://naver.me/xNpwhC4H",
-      "conditions": ["로그인 없이 참여", "네이버폼"],
+      "conditions": [
+        "로그인 없이 참여",
+        "네이버폼"
+      ],
       "note": "필수 문항이 20개 이상이라 5분 정도 걸립니다."
     },
     {
@@ -320,7 +305,10 @@
       "announce": "12월 중 개별 통보",
       "url": "https://www.ktc.go.kr/noticeView.do?bbsId=313&menuId=23",
       "applyUrl": "https://survey.panel.co.kr/156658",
-      "conditions": ["로그인 없이 참여", "약 6분"],
+      "conditions": [
+        "로그인 없이 참여",
+        "약 6분"
+      ],
       "note": "홈페이지를 최근 1년 안에 이용한 적이 있어야 대상입니다."
     },
     {
@@ -336,7 +324,11 @@
       "announce": "공고 미기재(개별 통지)",
       "url": "https://pf.kakao.com/_ZeJMC",
       "applyUrl": "https://naver.me/xcg0KotK",
-      "conditions": ["로그인 없이 참여", "OX 2문항", "네이버폼"],
+      "conditions": [
+        "로그인 없이 참여",
+        "OX 2문항",
+        "네이버폼"
+      ],
       "note": "공식 채널은 12월 20일까지로 안내하면서 조기 마감을 예고했습니다. 19일까지 응모를 권합니다."
     },
     {
@@ -352,7 +344,11 @@
       "announce": "매월 검침 후 다음 달 요금에 자동 반영",
       "url": "https://esp.kepco.co.kr",
       "applyUrl": "https://esp.kepco.co.kr",
-      "conditions": ["사전 신청 필요", "본인인증", "7~12월 검침분 한시 적용"],
+      "conditions": [
+        "사전 신청 필요",
+        "본인인증",
+        "7~12월 검침분 한시 적용"
+      ],
       "note": "직전 2개년 같은 달 평균 대비 1%만 절감해도 지급됩니다. 한전ON 앱에서도 신청할 수 있습니다."
     },
     {
@@ -425,7 +421,10 @@
       "announce": "매월 이용 실적 기준 다음 달 7일 환급",
       "url": "https://korea-pass.kr",
       "applyUrl": "https://korea-pass.kr",
-      "conditions": ["K-패스 전용카드 발급 후 회원가입", "월 15회 이상 이용"],
+      "conditions": [
+        "K-패스 전용카드 발급 후 회원가입",
+        "월 15회 이상 이용"
+      ],
       "note": "2026년부터 '모두의 카드' 정액권 혜택이 자동 적용돼, 시스템이 유리한 방식으로 계산합니다. 카드 등록·회원가입은 K-패스·모두의카드 누리집(korea-pass.kr)에서 합니다."
     },
     {
@@ -441,8 +440,169 @@
       "announce": "사고 발생 시 보험사에 직접 청구",
       "url": "https://www.siheung.go.kr/portal/contents.do?mId=0409000000",
       "applyUrl": "https://www.siheung.go.kr/portal/contents.do?mId=0409000000",
-      "conditions": ["별도 가입 절차 없음", "청구 시 증빙서류 필요"],
+      "conditions": [
+        "별도 가입 절차 없음",
+        "청구 시 증빙서류 필요"
+      ],
       "note": "시가 보험료를 전액 부담하는 자동 가입 보험입니다. 보장기간 2026-03-01~2027-02-28, 청구는 NH농협손해보험(1644-9666)."
+    },
+    {
+      "id": "kmrb-family-media-pledge-2026",
+      "title": "「우리 가족 미디어 서약」 캠페인 설문조사 이벤트",
+      "org": "영상물등급위원회",
+      "category": "survey",
+      "region": "전국",
+      "prize": "네이버페이 포인트 1만원권 206명 추첨",
+      "target": "만 14세 이상 누구나",
+      "startDate": "2026-12-11",
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "announce": "2026-12-21",
+      "url": "https://forms.gle/tWYakqCELAPmEnxn7",
+      "applyUrl": "https://forms.gle/tWYakqCELAPmEnxn7",
+      "conditions": [
+        "로그인 없이 구글폼으로 참여",
+        "7문항·약 3분",
+        "경품 응모는 개인정보 동의 후 이름·휴대전화 입력"
+      ],
+      "note": "캠페인을 처음 알았다고 답하면 관련 문항 일부를 건너뜁니다. 당첨자는 영등위 인스타그램에 공지됩니다."
+    },
+    {
+      "id": "nps-onair-chosung-quiz-2026",
+      "title": "국민연금 'ㅇㅇㅇ' 새 단장 기념 초성 퀴즈",
+      "org": "국민연금공단",
+      "category": "survey",
+      "region": "전국",
+      "prize": "다이소 모바일 금액권 5,000원 60명 추첨",
+      "target": "누구나",
+      "startDate": "2026-12-11",
+      "deadline": "2026-12-17T23:30:00+09:00",
+      "announce": "경품은 12월 중 개별 발송",
+      "url": "https://www.npsonair.kr/nps_event/4048",
+      "applyUrl": "https://form.naver.com/response/Gnh9pnSDruM",
+      "conditions": [
+        "로그인 없이 네이버폼으로 참여",
+        "정답·이름·휴대전화만 입력",
+        "1인 1회"
+      ],
+      "note": "정답은 새 단장한 홈페이지 이름 '온에어'. 연락처 오입력 시 당첨에서 제외됩니다."
+    },
+    {
+      "id": "tt-excellent-cases-vote-2026",
+      "title": "2026년 우수심판례 대국민 투표",
+      "org": "조세심판원",
+      "category": "survey",
+      "region": "전국",
+      "prize": "상품권 50만원 1명 / 교보문고 5만원 10명 / 네이버페이 1만원 100명",
+      "target": "누구나",
+      "startDate": "2026-12-09",
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "announce": "투표 종료 후 1주일 이내",
+      "url": "https://www.tt.go.kr/mUser/community/noticeView.do?board_idx=new&board_num=19125&ref_c=124",
+      "applyUrl": "https://form.naver.com/response/Ab8mFY6c0tH",
+      "conditions": [
+        "로그인 없이 네이버폼으로 참여",
+        "심판례 15건 중 2건 선택 + 선정 이유 작성",
+        "1인 1회(중복 응모 제외)"
+      ],
+      "note": "선정 이유를 100자 이상 쓰면 교보문고 상품권 추첨에도 함께 들어갑니다."
+    },
+    {
+      "id": "mois-earthquake-quiz-2026-12",
+      "title": "2026 지진안전 누리집 12월 퀴즈 EVENT",
+      "org": "행정안전부",
+      "category": "survey",
+      "region": "전국",
+      "prize": "모바일 상품권 5,000원 30명 추첨",
+      "target": "누구나(전국)",
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-22T23:59:00+09:00",
+      "announce": "2026-12-24 (지진안전 누리집 공지)",
+      "url": "https://www.xn--le5b23c9wbqa.com/communication/event.php?code=event02&idx=5367&ptype=view",
+      "applyUrl": "https://forms.gle/3VBYRpbVJTVwHKQz6",
+      "conditions": [
+        "로그인 없이 구글폼으로 참여",
+        "장소별 지진 행동요령 OX 3문항",
+        "이름·연락처 입력"
+      ],
+      "note": "엘리베이터에서는 가장 먼저 열리는 층에서 내려 계단 이용(O), 운전 중에는 차를 세우고 대피(X), 전철에서는 손잡이·기둥을 잡습니다(O)."
+    },
+    {
+      "id": "icouncil-emoji-quiz-2026-12",
+      "title": "인천광역시의회 12월 이모지 퀴즈",
+      "org": "인천광역시의회",
+      "category": "survey",
+      "region": "인천",
+      "prize": "다이소 모바일 금액권 1만원권 80명 추첨",
+      "target": "누구나",
+      "startDate": "2026-12-09",
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "announce": "2026-12-23",
+      "url": "https://naver.me/F7FBTVFG",
+      "applyUrl": "https://naver.me/F7FBTVFG",
+      "conditions": [
+        "의회 SNS 팔로우 + 정답 댓글",
+        "닉네임·댓글이 보이는 인증샷을 폼으로 제출",
+        "경품 정보는 당첨자에게만 수집"
+      ],
+      "note": "힌트 'ㅅㅁ곁에, 든든한 ㅇㅎ' → 슬로건은 '시민 곁에, 든든한 의회'입니다."
+    },
+    {
+      "id": "ansan-sled-quiz-2026",
+      "title": "2026년 안산 눈썰매장 개장 기념 퀴즈 이벤트",
+      "org": "안산도시공사",
+      "category": "survey",
+      "region": "경기 안산",
+      "prize": "모바일 커피 쿠폰 500명 추첨",
+      "target": "누구나",
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-23T23:59:00+09:00",
+      "announce": "2026-12-24 개별 안내",
+      "url": "https://www.youtube.com/watch?v=8pUQNJdSMa0",
+      "conditions": [
+        "공사 SNS(인스타·카카오채널·유튜브·당근) 1곳 이상 구독",
+        "카드뉴스 QR의 네이버폼에 정답과 구독 인증사진 제출"
+      ],
+      "note": "정답은 '주말·공휴일'(무료 왕복 셔틀버스). 눈썰매장 운영 2026-12-24~2027-02-06, 10:00~17:00, 월요일 휴무."
+    },
+    {
+      "id": "anseong-top10-news-vote-2026",
+      "title": "2026년 안성을 빛낸 10대 뉴스 투표",
+      "org": "안성시",
+      "category": "survey",
+      "region": "경기 안성",
+      "prize": "네이버페이 1만원권 100명 추첨",
+      "target": "누구나",
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "announce": "별도 발표 없이 당첨자 개별 발송",
+      "url": "https://www.anseong.go.kr/csc/gongdo/bbs/view.do?bIdx=203621&mId=0500000000&ptIdx=16",
+      "applyUrl": "https://forms.gle/NxSfRXCU7mvoP8a7A",
+      "conditions": [
+        "안녕안성 SNS 팔로우 후 구글폼 투표",
+        "후보 13건 중 3개 선택",
+        "투표 참여자만 경품 응모 인정"
+      ],
+      "note": "10대 뉴스 최종 발표는 2026-12-21 안성시 홈페이지·보도자료."
+    },
+    {
+      "id": "kspo-value-system-survey-2nd",
+      "title": "KSPO 경영가치체계 진단 2차 국민설문",
+      "org": "서울올림픽기념국민체육진흥공단",
+      "category": "survey",
+      "region": "전국",
+      "prize": "5천원 상당 커피 쿠폰 200명 추첨",
+      "target": "대한민국 국민 누구나",
+      "startDate": "2026-12-03",
+      "deadline": "2026-12-16T23:59:00+09:00",
+      "announce": "기관 일정에 따라 개별 안내",
+      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=19a743dfccbb4e379b49ee225d36f56a",
+      "applyUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=19a743dfccbb4e379b49ee225d36f56a",
+      "conditions": [
+        "모두의 광장 로그인(간편인증) 필요",
+        "약 3분",
+        "회원 연락처로 당첨 안내"
+      ],
+      "note": "오늘(12/16) 마감입니다. 로그인 없이 참여하려면 다른 폼 기반 이벤트를 고르세요."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:45:00+09:00",
+  "updatedAt": "2026-12-17T10:50:00+09:00",
   "timezone": "Asia/Seoul",
   "notice": "각 항목의 기간·경품·대상은 주최 기관 공고를 기준으로 정리했습니다. 응모 전 공식 공고에서 최종 확인하세요.",
   "events": [
@@ -215,63 +215,6 @@
         "빈칸 1문항"
       ],
       "note": "겨울호 표지 기사의 빈칸을 채워 제출하는 방식입니다."
-    },
-    {
-      "id": "goodprice-2026-survey",
-      "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
-      "org": "행정안전부",
-      "category": "survey",
-      "region": "전국",
-      "prize": "우수 의견 3명 아이스크림 1만원권 / 추첨 100명 편의점 5천원권",
-      "target": "누구나",
-      "startDate": "2026-11-19",
-      "deadline": "2026-12-16T23:59:00+09:00",
-      "announce": "공고 미기재(개별 통지)",
-      "url": "https://www.goodprice.go.kr/cmnt/boardList.do?bbsId=BBSCTT_00101",
-      "applyUrl": "https://www.goodprice.go.kr/",
-      "conditions": [
-        "로그인 없이 참여",
-        "구글폼"
-      ],
-      "note": "착한가격업소 이용 경험이 없어도 응답할 수 있습니다."
-    },
-    {
-      "id": "ggtour-2026-statistics-survey",
-      "title": "2026년 경기도 주요관광지 방문객 실태조사 통계 이용자 만족도 조사",
-      "org": "경기관광공사",
-      "category": "survey",
-      "region": "경기",
-      "prize": "소정의 기프티콘 추첨",
-      "target": "누구나",
-      "startDate": "2026-12-01",
-      "deadline": "2026-12-16T23:59:00+09:00",
-      "announce": "조사 종료 후 당첨자 개별 연락",
-      "url": "https://ggtour.or.kr/gto/notice/notice/8a333cb4-a147-482b-9408-4afc573267bd?type=NOTI_NOTICE",
-      "applyUrl": "https://ggtourstat26.vercel.app/",
-      "conditions": [
-        "로그인 없이 참여",
-        "약 6분"
-      ],
-      "note": "통계자료를 몰라도 응답할 수 있고 정답은 없습니다."
-    },
-    {
-      "id": "busanpa-2026-top10-vote",
-      "title": "2026년 부산항 10대 성과 온라인 투표",
-      "org": "부산항만공사",
-      "category": "survey",
-      "region": "전국",
-      "prize": "커피 기프티콘 100명 무작위 추첨",
-      "target": "누구나",
-      "startDate": "2026-12-07",
-      "deadline": "2026-12-16T23:59:00+09:00",
-      "announce": "2026-12-21 경품 발송(개별)",
-      "url": "https://www.busanpa.com/board/view.bpa?boardId=BBS_0000027&dataSid=37204&menuCd=DOM_000000105001001000",
-      "applyUrl": "https://m.site.naver.com/2mstw",
-      "conditions": [
-        "로그인 없이 참여",
-        "후보 15개 중 3개 선택"
-      ],
-      "note": "QR 링크로 접속하면 모바일에서 바로 투표할 수 있습니다."
     },
     {
       "id": "ggassembly-2026-survey",
@@ -585,24 +528,130 @@
       "note": "10대 뉴스 최종 발표는 2026-12-21 안성시 홈페이지·보도자료."
     },
     {
-      "id": "kspo-value-system-survey-2nd",
-      "title": "KSPO 경영가치체계 진단 2차 국민설문",
-      "org": "서울올림픽기념국민체육진흥공단",
+      "id": "komir-goldenbell-quiz-2026",
+      "title": "광업인의 날 기념 도전! 광업 골든벨 퀴즈",
+      "org": "한국광해광업공단",
       "category": "survey",
       "region": "전국",
-      "prize": "5천원 상당 커피 쿠폰 200명 추첨",
-      "target": "대한민국 국민 누구나",
-      "startDate": "2026-12-03",
-      "deadline": "2026-12-16T23:59:00+09:00",
-      "announce": "기관 일정에 따라 개별 안내",
-      "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=19a743dfccbb4e379b49ee225d36f56a",
-      "applyUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=19a743dfccbb4e379b49ee225d36f56a",
+      "prize": "1만원 상당 커피쿠폰 25명 추첨",
+      "target": "누구나",
+      "startDate": "2026-11-25",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "announce": "공고 미기재(개별 안내)",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform",
       "conditions": [
-        "모두의 광장 로그인(간편인증) 필요",
-        "약 3분",
-        "회원 연락처로 당첨 안내"
+        "구글폼에서 광업 상식 퀴즈 5문항 응답",
+        "이름·휴대전화 입력 후 개인정보 수집·이용 동의"
       ],
-      "note": "오늘(12/16) 마감입니다. 로그인 없이 참여하려면 다른 폼 기반 이벤트를 고르세요."
+      "note": "정답: ①스마트폰에 광물자원 사용 O ②우리나라 생산 광물은 모두 금속광물 X ③시멘트 주원료 석회석 ④리튬·코발트·니켈은 핵심광물 ⑤광업 기본 제도는 광업법. 만점 시 25명 추첨."
+    },
+    {
+      "id": "kofice-homepage-satisfaction-2026",
+      "title": "2026년 한국국제문화교류진흥원(KOFICE) 홈페이지 이용자 만족도 조사",
+      "org": "한국국제문화교류진흥원",
+      "category": "survey",
+      "region": "전국",
+      "prize": "배달의민족 모바일 상품권 1만원권 10명 추첨",
+      "target": "누구나",
+      "startDate": "2026-12-04",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "announce": "공고 미기재(개별 안내)",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg/viewform",
+      "conditions": [
+        "구글폼 설문 11문항 응답",
+        "이름·연락처 입력, 개인정보 동의"
+      ],
+      "note": "홈페이지 방문 빈도·이용 목적·만족도·개선 의견을 묻는 조사. 로그인 없이 응답 가능."
+    },
+    {
+      "id": "ggaf-top10-survey-2026",
+      "title": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
+      "org": "경기도농수산진흥원",
+      "category": "survey",
+      "region": "경기",
+      "prize": "메가MGC커피 아메리카노 50명 추첨",
+      "target": "누구나",
+      "startDate": "2026-12-15",
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "announce": "2026-12-23",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+      "conditions": [
+        "구글폼 설문 응답(1번 문항은 23개 사업 중 5개 선택 필수)",
+        "이름·휴대전화 입력, 경품용 개인정보 수집·이용 동의"
+      ],
+      "note": "2026년 사업 평가와 2027년 우선 지원 분야를 묻는 설문. 거주 지역과 관계없이 참여 가능."
+    },
+    {
+      "id": "keco-mission-quiz-2026",
+      "title": "한국환경공단의 미션, '지속가능한 미래, 함께 누리는 환경' 퀴즈 이벤트",
+      "org": "한국환경공단",
+      "category": "survey",
+      "region": "전국",
+      "prize": "케이크 쿠폰 15명·커피 쿠폰 85명 (총 100명 추첨)",
+      "target": "누구나",
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "announce": "공고 미기재(개별 안내)",
+      "url": "https://form.naver.com/response/U5jXn9p7Uj",
+      "conditions": [
+        "네이버폼에서 미션 관련 퀴즈 응답",
+        "이름·휴대전화 입력, 개인정보 동의"
+      ],
+      "note": "정답은 '깨끗한 환경을 미래 세대까지 이어가는 것'(②). 네이버 로그인을 요구하는 폼이므로 로그인 상태에서 참여."
+    },
+    {
+      "id": "reb-midterm-strategy-survey-2026",
+      "title": "한국부동산원 중장기 경영전략 대국민 설문조사",
+      "org": "한국부동산원",
+      "category": "survey",
+      "region": "전국",
+      "prize": "투썸플레이스 커피 쿠폰 50명 추첨",
+      "target": "누구나",
+      "startDate": "2026-12-08",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "announce": "공고 미기재(개별 안내)",
+      "url": "https://form.naver.com/response/8ViEyVptZzL",
+      "conditions": [
+        "네이버폼 설문 응답",
+        "연락처 입력, 개인정보 동의"
+      ],
+      "note": "중장기 경영전략 수립을 위한 대국민 의견 수렴 설문. 네이버 로그인이 필요한 폼."
+    },
+    {
+      "id": "korad-homepage-survey-2026h2",
+      "title": "2026년 2차 한국원자력환경공단 누리집 만족도 조사",
+      "org": "한국원자력환경공단",
+      "category": "survey",
+      "region": "전국",
+      "prize": "투썸플레이스 아메리카노 기프티콘 100명 추첨",
+      "target": "누리집 이용자",
+      "startDate": "2026-12-07",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "announce": "12월 중 누리집 공지사항 게시",
+      "url": "https://naver.me/58qKhGaL",
+      "conditions": [
+        "네이버폼 설문(10페이지) 응답",
+        "이름·휴대전화 입력, 개인정보 수집·제3자 제공 동의"
+      ],
+      "note": "방문 빈도·이용 기기·방문 목적·만족도·개선 의견 문항. 당첨자는 개별 연락."
+    },
+    {
+      "id": "kofice-now-quiz-2026-12",
+      "title": "[EVENT] 정답은 뉴스레터 속에! KOFICE NOW 12월호 퀴즈",
+      "org": "한국국제문화교류진흥원",
+      "category": "survey",
+      "region": "전국",
+      "prize": "배달의민족 1만원권 5명·투썸플레이스 5,000원권 10명 추첨",
+      "target": "KOFICE NOW 뉴스레터 구독자",
+      "startDate": "2026-12-04",
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "announce": "당첨자 개별 안내",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
+      "conditions": [
+        "KOFICE NOW 뉴스레터 구독(정답자 중 구독 여부 확인 후 추첨)",
+        "구글폼에 정답 1문항 응답, 휴대전화·이메일 입력"
+      ],
+      "note": "정답은 '남극 운석'. 12월호 트렁크씨어터프로젝트 인터뷰 참고."
     }
   ]
 }

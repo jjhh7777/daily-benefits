@@ -1,8 +1,105 @@
 {
-  "updatedAt": "2026-12-17T10:50:00+09:00",
+  "updatedAt": "2026-12-18T10:45:00+09:00",
   "timezone": "Asia/Seoul",
   "notice": "각 항목의 기간·경품·대상은 주최 기관 공고를 기준으로 정리했습니다. 응모 전 공식 공고에서 최종 확인하세요.",
   "events": [
+    {
+      "id": "seoulmetro-2026-accessible-seat-survey",
+      "title": "2026년 교통약자 배려문화 및 임산부 배려석 설문조사",
+      "org": "서울교통공사",
+      "category": "survey",
+      "region": "전국(서울 지하철 이용객)",
+      "prize": "올리브영 모바일 상품권 5,000원권 50명 추첨",
+      "target": "서울 지하철 이용 고객 누구나(교통약자·일반인 포함)",
+      "startDate": "2026-11-30",
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "announce": "2026-12-30 서울교통공사 홈페이지 공지사항",
+      "url": "https://www.seoulmetro.co.kr/kr/board.do?menuIdx=546&bbsIdx=2222074",
+      "applyUrl": "https://form.naver.com/response/ILvbAn4zlZu",
+      "conditions": [
+        "네이버폼 5페이지 설문",
+        "로그인 없이 참여",
+        "마지막 연락처 입력(하이픈 없이) 시 추첨 대상"
+      ],
+      "note": "배려석 운영 방식과 양보 문화를 묻는 조사. 일반 고객을 고르면 2~3페이지는 건너뜁니다."
+    },
+    {
+      "id": "nl-koreanmemory-onnaru-survey-2026",
+      "title": "2026년도 코리안메모리 및 온나루 만족도 조사",
+      "org": "국립중앙도서관",
+      "category": "survey",
+      "region": "전국",
+      "prize": "커피 상품권 100명 추첨",
+      "target": "누구나(서비스 이용 경험자 우대)",
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "announce": "2026-12-29 코리안메모리·온나루 플랫폼 공지",
+      "url": "https://www.nl.go.kr/NL/contents/N50601000000.do?id=60272&schBcid=normal0202&schM=view",
+      "applyUrl": "https://forms.gle/cV9t8FCJhVwjMgQj8",
+      "conditions": [
+        "구글폼 3단계 35문항",
+        "5점 척도 위주, 약 10분",
+        "휴대전화번호 입력·개인정보 동의"
+      ],
+      "note": "코리안메모리 15문항과 온나루 13문항, 방문 계기·빈도·이용 시간 순서로 묻습니다."
+    },
+    {
+      "id": "kihf-2026-channel-survey",
+      "title": "2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조사",
+      "org": "한국건강가정진흥원",
+      "category": "survey",
+      "region": "전국",
+      "prize": "컴포즈커피 5,000원권 60명 추첨",
+      "target": "누구나",
+      "startDate": "2026-12-17",
+      "deadline": "2026-12-21T12:00:00+09:00",
+      "announce": "공고 미기재(개별 안내)",
+      "url": "https://www.familynet.or.kr/",
+      "applyUrl": "https://forms.gle/pa4QU1EJc1RRc55D7",
+      "conditions": [
+        "구글폼 설문 약 3분",
+        "이름·휴대전화번호 입력·개인정보 동의",
+        "마감 12월 21일 낮 12시"
+      ],
+      "note": "인스타그램·유튜브·블로그 채널 만족도와 선호 콘텐츠를 묻는 조사."
+    },
+    {
+      "id": "nmf-2026-newsletter-survey",
+      "title": "2026년도 국립박물관문화재단 뉴스레터 만족도 조사",
+      "org": "국립박물관문화재단",
+      "category": "survey",
+      "region": "전국",
+      "prize": "기프티콘 추첨(품목·인원 공고 미기재)",
+      "target": "누구나(뉴스레터 구독 여부 무관하게 응답 가능)",
+      "startDate": "2026-12-03",
+      "deadline": "2026-12-20T23:30:00+09:00",
+      "announce": "공고 미기재(개별 안내)",
+      "url": "https://www.nmf.or.kr/agency/sub/20181024163236588100_contents.do?article_id=20261203114058769100&bbs=20190314151226297100&mode=view&page=1",
+      "applyUrl": "https://form.naver.com/response/5HP56RXqhUO",
+      "conditions": [
+        "네이버폼 16문항 약 3분",
+        "로그인 없이 참여"
+      ],
+      "note": "뉴스레터 콘텐츠 다양성·유익성·디자인·발행 주기 만족도를 묻는 조사."
+    },
+    {
+      "id": "incheon-2026-homepage-survey",
+      "title": "인천광역시 누리집(웹사이트) 이용 현황 조사",
+      "org": "인천광역시",
+      "category": "survey",
+      "region": "인천",
+      "prize": "커피 쿠폰 1만원 상당 100명 추첨",
+      "target": "인천광역시 누리집 이용자",
+      "startDate": "2026-12-14",
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "announce": "2026-12-23",
+      "url": "https://www.incheon.go.kr/",
+      "conditions": [
+        "인천광역시 홈페이지 로그인 필요",
+        "설문 참여 시 홀씨 300포인트(1일 1회)"
+      ],
+      "note": "시민참여 → 누리집 이용 현황 조사 메뉴에서 참여. 구글폼·네이버폼 등 외부 링크 설문은 제외됩니다."
+    },
     {
       "id": "siheung-2026-capacity-survey",
       "title": "2026년 시흥시민 역량진단 & 평생학습 수요조사",
@@ -295,44 +392,6 @@
       "note": "직전 2개년 같은 달 평균 대비 1%만 절감해도 지급됩니다. 한전ON 앱에서도 신청할 수 있습니다."
     },
     {
-      "id": "keia-e2u-quiz-2026",
-      "title": "퀴즈풀고 맥북받자! 에너지정책소통센터·에너지뉴스클리핑(E2U) 홍보캠페인",
-      "org": "한국에너지정보문화재단",
-      "category": "survey",
-      "region": "전국",
-      "prize": "맥북 네오 256GB 1명 · 에어팟 프로 3세대 2명 · 올리브영 3만원권 10명 · 메가커피 아메리카노 300명",
-      "target": "누구나",
-      "startDate": "2026-11-12",
-      "deadline": "2026-12-17T23:59:00+09:00",
-      "announce": "2026-12-18 재단 공지·응모 폼 안내",
-      "url": "https://www.e-policy.or.kr/web/lay1/bbs/S1T15C17/A/1/view.do?article_seq=6787",
-      "applyUrl": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
-      "conditions": [
-        "로그인 없이 참여(구글폼)",
-        "퀴즈 1문항 + 만족도 조사"
-      ],
-      "note": "정답은 ① 에너지 정책소통센터. E2U 카카오톡 채널 추가·캡처 제출은 당첨 확률을 높이는 선택 사항입니다."
-    },
-    {
-      "id": "grtc-2026-humanrights-survey",
-      "title": "2026년 인권중대성평가 설문조사",
-      "org": "광주교통공사",
-      "category": "survey",
-      "region": "광주",
-      "prize": "모바일 커피 쿠폰 100명 추첨",
-      "target": "광주시민·직원·협력업체 등 누구나",
-      "startDate": "2026-12-14",
-      "deadline": "2026-12-17T23:59:00+09:00",
-      "announce": "공고에 발표일 미기재(개별 안내)",
-      "url": "https://www.grtc.co.kr/subway/poll140",
-      "applyUrl": "https://www.grtc.co.kr/subway/poll140",
-      "conditions": [
-        "로그인 없이 참여",
-        "15문항(인권이슈 12개 심각성 평가)"
-      ],
-      "note": "분야별 인권이슈의 규모·범위·회복 가능성을 상/중/하로 평가합니다. 성별은 필수, 휴대전화는 경품 추첨용 선택 입력입니다."
-    },
-    {
       "id": "sen-edu4all-campaign-2026",
       "title": "「서울, 모두를 위한 기본교육」 공익캠페인 이벤트 3종",
       "org": "서울특별시교육청·다음",
@@ -388,66 +447,6 @@
         "청구 시 증빙서류 필요"
       ],
       "note": "시가 보험료를 전액 부담하는 자동 가입 보험입니다. 보장기간 2026-03-01~2027-02-28, 청구는 NH농협손해보험(1644-9666)."
-    },
-    {
-      "id": "kmrb-family-media-pledge-2026",
-      "title": "「우리 가족 미디어 서약」 캠페인 설문조사 이벤트",
-      "org": "영상물등급위원회",
-      "category": "survey",
-      "region": "전국",
-      "prize": "네이버페이 포인트 1만원권 206명 추첨",
-      "target": "만 14세 이상 누구나",
-      "startDate": "2026-12-11",
-      "deadline": "2026-12-17T23:59:00+09:00",
-      "announce": "2026-12-21",
-      "url": "https://forms.gle/tWYakqCELAPmEnxn7",
-      "applyUrl": "https://forms.gle/tWYakqCELAPmEnxn7",
-      "conditions": [
-        "로그인 없이 구글폼으로 참여",
-        "7문항·약 3분",
-        "경품 응모는 개인정보 동의 후 이름·휴대전화 입력"
-      ],
-      "note": "캠페인을 처음 알았다고 답하면 관련 문항 일부를 건너뜁니다. 당첨자는 영등위 인스타그램에 공지됩니다."
-    },
-    {
-      "id": "nps-onair-chosung-quiz-2026",
-      "title": "국민연금 'ㅇㅇㅇ' 새 단장 기념 초성 퀴즈",
-      "org": "국민연금공단",
-      "category": "survey",
-      "region": "전국",
-      "prize": "다이소 모바일 금액권 5,000원 60명 추첨",
-      "target": "누구나",
-      "startDate": "2026-12-11",
-      "deadline": "2026-12-17T23:30:00+09:00",
-      "announce": "경품은 12월 중 개별 발송",
-      "url": "https://www.npsonair.kr/nps_event/4048",
-      "applyUrl": "https://form.naver.com/response/Gnh9pnSDruM",
-      "conditions": [
-        "로그인 없이 네이버폼으로 참여",
-        "정답·이름·휴대전화만 입력",
-        "1인 1회"
-      ],
-      "note": "정답은 새 단장한 홈페이지 이름 '온에어'. 연락처 오입력 시 당첨에서 제외됩니다."
-    },
-    {
-      "id": "tt-excellent-cases-vote-2026",
-      "title": "2026년 우수심판례 대국민 투표",
-      "org": "조세심판원",
-      "category": "survey",
-      "region": "전국",
-      "prize": "상품권 50만원 1명 / 교보문고 5만원 10명 / 네이버페이 1만원 100명",
-      "target": "누구나",
-      "startDate": "2026-12-09",
-      "deadline": "2026-12-17T23:59:00+09:00",
-      "announce": "투표 종료 후 1주일 이내",
-      "url": "https://www.tt.go.kr/mUser/community/noticeView.do?board_idx=new&board_num=19125&ref_c=124",
-      "applyUrl": "https://form.naver.com/response/Ab8mFY6c0tH",
-      "conditions": [
-        "로그인 없이 네이버폼으로 참여",
-        "심판례 15건 중 2건 선택 + 선정 이유 작성",
-        "1인 1회(중복 응모 제외)"
-      ],
-      "note": "선정 이유를 100자 이상 쓰면 교보문고 상품권 추첨에도 함께 들어갑니다."
     },
     {
       "id": "mois-earthquake-quiz-2026-12",

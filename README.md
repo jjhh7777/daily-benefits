@@ -9,8 +9,9 @@
 ## 구조
 
 ```
-index.html          목록 화면 (검색·분류·마감 배지)
+index.html          목록 화면 (검색·분류·마감 배지) + 참여 전 체크리스트 가이드
 about.html          소개·편집 원칙·면책
+contact.html        문의 (오류 제보·추가 제안)
 privacy.html        개인정보처리방침 (수집 없음)
 assets/style.css    스타일 (라이트/다크)
 assets/app.js       events.json 을 읽어 카드 렌더링

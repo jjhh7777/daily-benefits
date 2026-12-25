@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:12:00+09:00",
+ "updatedAt": "2026-12-25T11:30:00+09:00",
  "timezone": "Asia/Seoul",
  "notice": "각 항목의 기간·경품·대상은 주최 기관 공고를 기준으로 정리했습니다. 응모 전 공식 공고에서 최종 확인하세요.",
  "events": [
@@ -61,25 +61,6 @@
     "이름·전화번호 입력·개인정보 동의"
    ],
    "note": "소식지를 접한 경로, 읽는 빈도, 기사 구성·분량·주제의 만족도를 묻는 조사."
-  },
-  {
-   "id": "heritage-agency-intangible-open-event-survey-2026",
-   "title": "국가무형유산 공개행사 설문조사 이벤트",
-   "org": "국가유산진흥원",
-   "category": "survey",
-   "region": "전국",
-   "prize": "네이버페이 포인트 2만원권 400명 추첨",
-   "target": "누구나(비공개 인스타그램 계정 제외)",
-   "startDate": "2026-12-18",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "announce": "2026-12-29",
-   "url": "https://www.instagram.com/k.heritage.craft/",
-   "conditions": [
-    "인스타그램 @k.heritage.craft 팔로우·게시글 댓글 '참여 완료' 필수",
-    "프로필 링크·QR의 구글폼 설문 응답",
-    "세 단계를 모두 해야 추첨 대상"
-   ],
-   "note": "국가무형유산 공개행사에 대한 국민 인식·경험 설문. SNS 참여 단계가 있어 자동화로는 진행하지 않았습니다."
   },
   {
    "id": "mabik-h2-2026-survey",
@@ -369,45 +350,6 @@
    "note": "특화페이지에 소개되지 않은 장소를 적으면 추첨 대상에서 제외됩니다. 동일 배송지 중복 응모는 먼저 응모한 1명만 인정됩니다."
   },
   {
-   "id": "sh-factchecker-quiz-2026",
-   "title": "SH 청렴일보 - 도전! 시민 팩트체커",
-   "org": "서울주택도시개발공사(SH)",
-   "category": "survey",
-   "region": "전국",
-   "prize": "커피 기프티콘 100명 추첨",
-   "target": "누구나",
-   "deadline": "2026-12-24T18:00:00+09:00",
-   "announce": "당첨자 개별 안내",
-   "url": "https://form.naver.com/response/IMG7wP92VsG",
-   "applyUrl": "https://form.naver.com/response/IMG7wP92VsG",
-   "conditions": [
-    "네이버폼에서 청렴 퀴즈 3문항 + 청렴 시책 투표 1문항 응답",
-    "로그인 없이 참여",
-    "이름·연락처 입력·개인정보 동의"
-   ],
-   "note": "정답: ① 부패방지 및 규범준수 국제표준 통합인증 ② 모바일 청렴 클린콜 ③ SH 퇴직자의 윤리적 행동지침. SH 청렴일보 기사에서 확인할 수 있습니다."
-  },
-  {
-   "id": "mpb-policy-mvp-2026",
-   "title": "2026 기획예산처 정책 MVP 심사",
-   "org": "기획예산처",
-   "category": "survey",
-   "region": "전국",
-   "prize": "2만원 상당 기프티콘 100명 추첨",
-   "target": "누구나",
-   "startDate": "2026-12-15",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "announce": "2026-12-30~31 문자 발송",
-   "url": "https://mpb.opentest.kr/",
-   "applyUrl": "https://mpb.opentest.kr/",
-   "conditions": [
-    "정책 16개 중 3개 선택 투표",
-    "로그인 없이 참여",
-    "이름·휴대전화 입력·개인정보 동의"
-   ],
-   "note": "기획예산처가 올해 마련한 정책 중 우수 정책 3개를 고르는 국민 투표. 투표 완료 후 이름과 연락처를 남기면 응모됩니다."
-  },
-  {
    "id": "incheon-urrc-2026-survey",
    "title": "2026 인천광역시 도시재생지원센터 홈페이지 이용자 만족도 조사",
    "org": "인천광역시 도시재생지원센터",
@@ -585,26 +527,6 @@
     "성함·휴대전화 입력·개인정보 동의"
    ],
    "note": "정답: 가로 탄소국경조정제도 / 세로 탄소누출 / 4지선다 ➍ 캐나다의 미국산 철강·알루미늄 수입 확대 정책."
-  },
-  {
-   "id": "kspo-cycle-brand-survey-2026",
-   "title": "2026 경륜·경정 브랜드 공감도 조사 이벤트",
-   "org": "국민체육진흥공단",
-   "category": "survey",
-   "region": "전국",
-   "prize": "네이버페이 포인트 5,000원권 200명 추첨",
-   "target": "누구나",
-   "startDate": "2026-12-11",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "announce": "2026-12-30 공식 SNS",
-   "url": "https://form.naver.com/response/JrXZLp8092S",
-   "applyUrl": "https://form.naver.com/response/JrXZLp8092S",
-   "conditions": [
-    "네이버폼 설문 20문항, 약 5분",
-    "로그인 없이 응답",
-    "이름·휴대전화 입력·개인정보 동의"
-   ],
-   "note": "경륜·경정 공식 SNS 이벤트 게시물을 확인하고 구독한 뒤 참여하는 방식으로 안내되며, 폼에서 구독 여부를 따로 묻지는 않습니다."
   },
   {
    "id": "drugfree-system-survey-2026",
@@ -950,25 +872,6 @@
    "note": "순천소식지 구독자를 대상으로 한 만족도 조사입니다."
   },
   {
-   "id": "mafra-agrifooddata-survey-2026",
-   "title": "농식품 공공데이터 신규 개방 수요 및 만족도 조사",
-   "org": "농림축산식품부·농림수산식품교육문화정보원",
-   "category": "survey",
-   "region": "전국",
-   "prize": "모바일 커피 쿠폰 5,000원 100명 추첨",
-   "target": "누구나",
-   "startDate": "2026-12-14",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "announce": "공고 미정",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScSgF2m7Sn854-B-5FSkCBCAhR0rXMOgfCq7t4clGt-6zfHgQ/viewform",
-   "conditions": [
-    "구글폼 7개 분야 34문항, 약 15분",
-    "공공데이터 활용 경험 없음 선택 시 조기 종료",
-    "휴대전화 번호 입력"
-   ],
-   "note": "농식품 공공데이터의 활용 경험과 신규 개방 수요를 묻는 조사입니다."
-  },
-  {
    "id": "donghak-homepage-quiz-2026-12",
    "title": "2026년 12월 홈페이지 퀴즈 이벤트",
    "org": "동학농민혁명기념재단",
@@ -1004,26 +907,6 @@
     "오류·불편사항·개선의견 작성"
    ],
    "note": "새 국민추천제 누리집(hrdb.go.kr/wepick)에서 발견한 오류나 불편사항을 제보하는 이벤트입니다."
-  },
-  {
-   "id": "dongnae-lifelong-survey-2026",
-   "title": "동래구 평생학습 수요조사",
-   "org": "부산광역시 동래구",
-   "category": "survey",
-   "region": "부산 동래",
-   "prize": "커피쿠폰 300명 추첨",
-   "target": "누구나(동래구 외 거주 선택 가능)",
-   "startDate": "2026-12-10",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "announce": "발표일 미안내",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A/viewform",
-   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A/viewform",
-   "conditions": [
-    "구글폼 6페이지",
-    "로그인 없이 참여",
-    "휴대전화번호 입력·개인정보 동의"
-   ],
-   "note": "거주지 문항에 '동래구 외 거주' 선택지가 있어 타 지역도 참여할 수 있습니다."
   },
   {
    "id": "seoul-sports-portal-survey-2026",
@@ -1183,46 +1066,6 @@
    "note": "결과 화면 하단 '이벤트 참여하기'에서 구글폼으로 이동합니다."
   },
   {
-   "id": "korail-publicdata-survey-2026",
-   "title": "한국철도공사 공공데이터 만족도 조사",
-   "org": "한국철도공사(코레일)",
-   "category": "survey",
-   "region": "전국",
-   "prize": "모바일 커피 쿠폰 100명 추첨",
-   "target": "누구나",
-   "startDate": "2026-12-18",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "announce": "개별 안내",
-   "url": "https://info.korail.com/info/selectBbsNttView.do?bbsNo=200&integrDeptCode=&key=910&nttNo=27714&pageIndex=1&searchCnd=all&searchCtgry=&searchKrwd=",
-   "applyUrl": "https://form.naver.com/response/3TJyRv59ERQ",
-   "conditions": [
-    "네이버 로그인 필요",
-    "네이버폼 설문(3~5분)"
-   ],
-   "note": "공공데이터 만족도 및 개선 의견을 묻습니다."
-  },
-  {
-   "id": "yeongju-festival-taste-survey-2027",
-   "title": "2027 당신의 영주 축제 취향은? 투표",
-   "org": "영주시",
-   "category": "survey",
-   "region": "전국",
-   "prize": "투썸플레이스 커피 쿠폰 5,000원권 96명 추첨",
-   "target": "누구나",
-   "startDate": "2026-12-17",
-   "deadline": "2026-12-24T23:59:00+09:00",
-   "announce": "2026-12-28 개별 발송",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFaB-C2s7vJQ04jhDgnQ0i5eHxaTVt_kPyiyuDzobDQScaEQ/viewform",
-   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfFaB-C2s7vJQ04jhDgnQ0i5eHxaTVt_kPyiyuDzobDQScaEQ/viewform",
-   "conditions": [
-    "구글폼 약 1분",
-    "로그인 없이 참여",
-    "1인 1회",
-    "휴대폰 번호 입력(경품 발송 후 파기)"
-   ],
-   "note": "2027년 영주시 축제 방향을 묻는 투표. 휴대폰 번호는 경품 발송 후 파기된다고 안내되어 있습니다."
-  },
-  {
    "id": "gugak-encyclopedia-initial-quiz-2026",
    "title": "국악사전 인물편 공개 기념 초성 퀴즈 — 나와 초성이 같은 국악인은 누구?",
    "org": "국립국악원",
@@ -1303,6 +1146,270 @@
     "성함·휴대전화 입력·개인정보 동의"
    ],
    "note": "거주지 선택지에 인천/경기권이 있어 타 지역도 참여할 수 있습니다. 홈페이지 메뉴·콘텐츠 만족도와 개선 의견을 묻습니다."
+  },
+  {
+   "id": "nps-webzine206-voice-2026",
+   "title": "웹진 《내 곁에 국민연금》 2026년 하반기호 독자 목소리",
+   "org": "국민연금공단",
+   "category": "survey",
+   "region": "전국",
+   "prize": "베이커리 기프티콘 10명 추첨",
+   "target": "누구나",
+   "startDate": "2026-11-09",
+   "deadline": "2026-12-25T23:30:00+09:00",
+   "announce": "2026-12-31 17:00",
+   "url": "https://www.npswebzine.kr/html/vol206/event-04.php",
+   "applyUrl": "https://form.naver.com/response/Hm4WTfHaRAH",
+   "conditions": [
+    "네이버폼 약 5분",
+    "로그인 없이 참여",
+    "웹진 리뷰·소감 100자 이내 필수",
+    "성명·연락처·이메일 입력",
+    "웹진 이벤트 4종 중복 당첨 불가"
+   ],
+   "note": "206호 소감과 만족도·즐겨보는 콘텐츠·더 다뤘으면 하는 주제를 묻는 설문입니다."
+  },
+  {
+   "id": "ktx-magazine-reader-survey-2026",
+   "title": "<KTX매거진> 독자 설문 조사",
+   "org": "한국철도공사(코레일) KTX매거진",
+   "category": "survey",
+   "region": "전국",
+   "prize": "포탈라카 낙산비치웰니스 1박 숙박권+2인 조식·웰니스 프로그램 2명 · 디마레 캐시미어 카디건 2명 · 닥터눈 클린앤힐링 티슈 세트 10명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-01",
+   "deadline": "2026-12-25T23:59:00+09:00",
+   "announce": "2027-01-27",
+   "url": "https://form.naver.com/response/6eFCHQ72qRf",
+   "applyUrl": "https://form.naver.com/response/6eFCHQ72qRf",
+   "conditions": [
+    "네이버폼 약 3분",
+    "로그인 없이 참여",
+    "성명·연락처 입력·개인정보 동의"
+   ],
+   "note": "KTX 이용 목적·선호 여행 테마·매거진 만족도·바라는 점을 묻습니다."
+  },
+  {
+   "id": "gwangsan-diary-event-2027",
+   "title": "2027 광산구보 다이어리 이벤트",
+   "org": "광주광역시 광산구",
+   "category": "survey",
+   "region": "광주 광산",
+   "prize": "2027 광산구보 다이어리 — 개인 200명·단체 20팀(팀당 최대 50부)",
+   "target": "누구나",
+   "startDate": "2026-12-18",
+   "deadline": "2026-12-26T18:00:00+09:00",
+   "announce": "2027년 1월 중 개인 우편 발송·단체 구청 방문 수령",
+   "url": "https://form.naver.com/response/84wCDecTLX6",
+   "applyUrl": "https://form.naver.com/response/84wCDecTLX6",
+   "conditions": [
+    "네이버폼 약 2분",
+    "로그인 없이 참여",
+    "성명·연락처·주소 입력·개인정보 동의"
+   ],
+   "note": "2027년 새해 소원과 광산구에 대한 바람을 남기는 이벤트입니다."
+  },
+  {
+   "id": "moef-polarization-policy-contest-2026",
+   "title": "양극화 완화 정책제안 공모",
+   "org": "재정경제부",
+   "category": "survey",
+   "region": "전국",
+   "prize": "문화상품권 2만원 상당 200명 추첨",
+   "target": "누구나(만 14세 이상)",
+   "startDate": "2026-12-16",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "announce": "별도 공지 확인",
+   "url": "https://form.naver.com/response/Gd9NxO7tNxg",
+   "applyUrl": "https://form.naver.com/response/Gd9NxO7tNxg",
+   "conditions": [
+    "네이버폼 11단계 약 10분",
+    "로그인 없이 참여",
+    "1인 1회",
+    "정책제안·기본정보 응답",
+    "휴대전화 입력·개인정보 동의"
+   ],
+   "note": "분야(일자리·사회안전망 등)를 고르고 제안·보완점·직접 겪은 사례·정책 아이디어를 작성합니다. 폼 마감은 2027-01-01 00:00입니다."
+  },
+  {
+   "id": "seoul-safecity-survey-2026",
+   "title": "2026년 서울안전누리 사용자 만족도 조사",
+   "org": "서울특별시 재난안전실",
+   "category": "survey",
+   "region": "서울",
+   "prize": "커피 쿠폰 추첨",
+   "target": "서울시민",
+   "startDate": "2026-12-16",
+   "deadline": "2026-12-25T23:59:00+09:00",
+   "announce": "별도 공지 확인",
+   "url": "https://mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=100262",
+   "applyUrl": "https://mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=100262",
+   "conditions": [
+    "서울시 엠보팅 투표 참여",
+    "서울시민 서약 필요",
+    "5점 척도 13문항 약 3분"
+   ],
+   "note": "서울안전누리(safecity.seoul.go.kr) 서비스 만족도 조사입니다. 서울시민 대상으로 안내되어 있습니다."
+  },
+  {
+   "id": "kigam-newsletter-sns-survey-2026",
+   "title": "KIGAM e-소식지 《지질자원사람》 및 공식 SNS 채널 만족도조사",
+   "org": "한국지질자원연구원(KIGAM)",
+   "category": "survey",
+   "region": "전국",
+   "prize": "네이버페이 모바일 기프티콘 1만원권 30명 추첨",
+   "target": "누구나(구독 채널이 없어도 참여 가능)",
+   "startDate": "2026-12-24",
+   "deadline": "2027-01-08T00:00:00+09:00",
+   "announce": "발표일 미정",
+   "url": "https://form.naver.com/response/FJ79E5yC8NY",
+   "applyUrl": "https://form.naver.com/response/FJ79E5yC8NY",
+   "conditions": [
+    "네이버폼 9단계 약 5분",
+    "로그인 없이 참여",
+    "휴대전화 입력"
+   ],
+   "note": "e-소식지와 유튜브·인스타그램·네이버 블로그·페이스북 채널 만족도를 묻습니다."
+  },
+  {
+   "id": "gwangju-talent-webzine-survey-2026",
+   "title": "웹진 「무돌씨의 마르지 않는 샘」 2026년 만족도 조사",
+   "org": "광주인재평생교육진흥원",
+   "category": "survey",
+   "region": "광주",
+   "prize": "배달의민족 5만원권 10명 · 올리브영 1만원권 10명 · 커피 쿠폰 200명 = 220명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-22",
+   "deadline": "2027-01-05T23:30:00+09:00",
+   "announce": "발표일 미정",
+   "url": "https://form.naver.com/response/KPHI7f3KADj",
+   "applyUrl": "https://form.naver.com/response/KPHI7f3KADj",
+   "conditions": [
+    "네이버폼 5단계 약 8분",
+    "로그인 없이 참여",
+    "이메일 입력(뉴스레터 발송)·개인정보 동의"
+   ],
+   "note": "웹진 콘텐츠 만족도·발행 방식·개선 의견을 묻습니다."
+  },
+  {
+   "id": "geumgang-finedust-ox-quiz-2026",
+   "title": "제8차 미세먼지 계절관리제 시민과 함께하는 OX 퀴즈",
+   "org": "금강유역환경청",
+   "category": "survey",
+   "region": "전국",
+   "prize": "소정의 선물 50명 추첨(품목 미공지)",
+   "target": "누구나",
+   "startDate": "2026-12-17",
+   "deadline": "2026-12-31T23:30:00+09:00",
+   "announce": "2027-01-15 개별 안내",
+   "url": "https://form.naver.com/response/KPqpaDxf2V5",
+   "applyUrl": "https://form.naver.com/response/KPqpaDxf2V5",
+   "conditions": [
+    "네이버폼 4쪽 OX 3문항 약 3분",
+    "네이버 로그인 후 참여",
+    "성명·휴대전화·주소 입력"
+   ],
+   "note": "문항마다 미세먼지 계절관리제 설명이 함께 나옵니다."
+  },
+  {
+   "id": "gov24-improvement-event-2026",
+   "title": "2026 정부24 개선의견 이벤트",
+   "org": "행정안전부 정부24",
+   "category": "survey",
+   "region": "전국",
+   "prize": "네이버페이 1만원권 400명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-16",
+   "deadline": "2026-12-30T23:59:00+09:00",
+   "announce": "발표일 미정",
+   "url": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA==",
+   "applyUrl": "https://intraplus.gov.kr/mngpor/otsd/surveyMng/srvyUrl.do?param=6d454e1b8902a98ce3a262f056e443932682f8aef8e9b22071cfa111b3d3db38:6c60e1d6e425c35b8af67a9d8dbe4949:lHdVIpeyQ1mgAUY+ndvITspRZJaiHMplLsImCR3IfHAMOfs4LUqozbvhd/9CLPalD1WoqpjxokIDjcjli6WuNA==",
+   "conditions": [
+    "설문 약 4분",
+    "로그인 없이 참여",
+    "성명·연락처 입력·개인정보 동의"
+   ],
+   "note": "온동네돌봄·모바일신분증·AI국민비서 검색 화면을 살펴보고 개선 아이디어를 제안하는 이벤트입니다."
+  },
+  {
+   "id": "nipa-allai-praise-2026",
+   "title": "'모두의 AI' 칭찬왕 활용 사례 공모",
+   "org": "과학기술정보통신부·정보통신산업진흥원(NIPA)",
+   "category": "survey",
+   "region": "전국",
+   "prize": "상품권 3만원(150건 선정)",
+   "target": "관심 있는 국민 누구나",
+   "startDate": "2026-12-11",
+   "deadline": "2026-12-31T00:00:00+09:00",
+   "announce": "발표일 미정",
+   "url": "https://form.naver.com/response/6Fgizf0uFa7",
+   "applyUrl": "https://form.naver.com/response/6Fgizf0uFa7",
+   "conditions": [
+    "네이버폼 약 10분",
+    "로그인 없이 참여",
+    "'모두의 AI' 3개 서비스 중 사용해 본 서비스 1개 선택",
+    "프롬프트·답변·칭찬 사례 제출"
+   ],
+   "note": "A.LL(SKT)·이음큐브(KT)·톡톡박사(카카오) 중 사용해 본 서비스의 좋은 점과 활용 사례를 제출합니다. 사실과 다른 응모는 선정에서 제외됩니다."
+  },
+  {
+   "id": "busan-ebc-best-support-vote-2026",
+   "title": "2026 부산경제진흥원 BEST 지원사업 투표 이벤트",
+   "org": "부산경제진흥원",
+   "category": "survey",
+   "region": "부산",
+   "prize": "투썸플레이스 뉴욕치즈 피스 + 아메리카노 R 2잔 20명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-15",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "announce": "발표일 미정",
+   "url": "https://form.naver.com/response/ACscBoq8Alf",
+   "applyUrl": "https://form.naver.com/response/ACscBoq8Alf",
+   "conditions": [
+    "네이버폼 약 3분",
+    "로그인 없이 참여"
+   ],
+   "note": "12월 뉴스레터에 소개된 9개 지원사업 중 BEST 1곳을 투표합니다."
+  },
+  {
+   "id": "sahakjaeum-homepage-survey-2026",
+   "title": "2026년 사학연금 홈페이지 설문 조사",
+   "org": "사립학교교직원연금공단(사학연금)",
+   "category": "survey",
+   "region": "전국",
+   "prize": "CU 모바일상품권 5,000원권 100명 추첨",
+   "target": "누구나(가입자·교직원이 아니어도 응답 가능)",
+   "startDate": "2026-12-15",
+   "deadline": "2026-12-26T23:59:00+09:00",
+   "announce": "2026-12-29 홈페이지 공지·개별 안내",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ/viewform",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ/viewform",
+   "conditions": [
+    "구글폼 약 5분",
+    "구글 계정 로그인 필요",
+    "응답 확인용 문항 포함"
+   ],
+   "note": "대문페이지·대표 홈페이지 개편을 앞두고 이용 형태와 첫 화면 인상을 묻는 설문입니다."
+  },
+  {
+   "id": "gunsan-pr-channel-survey-2026",
+   "title": "2026년 군산시 공식 홍보채널 이용 만족도 조사",
+   "org": "군산시",
+   "category": "survey",
+   "region": "전북 군산",
+   "prize": "CJ상품권 1만원권 100명 추첨",
+   "target": "군산시민 및 군산시 공식 홍보채널 이용자",
+   "startDate": "2026-12-15",
+   "deadline": "2026-12-31T23:30:00+09:00",
+   "announce": "발표일 미정",
+   "url": "https://form.naver.com/response/K2yehtXILkv",
+   "applyUrl": "https://form.naver.com/response/K2yehtXILkv",
+   "conditions": [
+    "네이버폼 약 6분",
+    "로그인 없이 참여",
+    "거주지 선택지에 서울 및 수도권 포함"
+   ],
+   "note": "군산시 블로그·유튜브·인스타그램 등 채널별 이용 경험과 만족도를 묻습니다."
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T11:05:00+09:00",
+ "updatedAt": "2026-12-27T10:55:00+09:00",
  "timezone": "Asia/Seoul",
  "notice": "각 항목의 기간·경품·대상은 주최 기관 공고를 기준으로 정리했습니다. 응모 전 공식 공고에서 최종 확인하세요.",
  "events": [
@@ -271,26 +271,6 @@
     "로그인 없이 참여, 이름·연락처·주소 입력"
    ],
    "note": "특화페이지에 소개되지 않은 장소를 적으면 추첨 대상에서 제외됩니다. 동일 배송지 중복 응모는 먼저 응모한 1명만 인정됩니다."
-  },
-  {
-   "id": "incheon-urrc-2026-survey",
-   "title": "2026 인천광역시 도시재생지원센터 홈페이지 이용자 만족도 조사",
-   "org": "인천광역시 도시재생지원센터",
-   "category": "survey",
-   "region": "인천",
-   "prize": "메가커피 아메리카노 기프티콘 참여자 전원(소진 시까지)",
-   "target": "누구나(홈페이지 미이용자도 '이용 경험 없음' 선택 가능)",
-   "startDate": "2026-12-12",
-   "deadline": "2026-12-26T23:59:00+09:00",
-   "announce": "2027-01-04",
-   "url": "https://www.iurc.or.kr/",
-   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdzwkwUrIJh2NfisZKHkHhlDrXH4zSYcRmJUzfjItnSk8-xfQ/viewform",
-   "conditions": [
-    "구글폼 12문항, 약 3분",
-    "로그인 없이 참여",
-    "휴대전화번호 입력(기프티콘 발송)"
-   ],
-   "note": "홈페이지를 이용해 본 적이 없어도 '이용한 적 없음'을 골라 참여할 수 있습니다. 기프티콘은 조기 소진될 수 있습니다."
   },
   {
    "id": "visitgangwon-2026-sns-survey",
@@ -1052,26 +1032,6 @@
    "note": "거주지 선택지에 인천/경기권이 있어 타 지역도 참여할 수 있습니다. 홈페이지 메뉴·콘텐츠 만족도와 개선 의견을 묻습니다."
   },
   {
-   "id": "gwangsan-diary-event-2027",
-   "title": "2027 광산구보 다이어리 이벤트",
-   "org": "광주광역시 광산구",
-   "category": "survey",
-   "region": "광주 광산",
-   "prize": "2027 광산구보 다이어리 — 개인 200명·단체 20팀(팀당 최대 50부)",
-   "target": "누구나",
-   "startDate": "2026-12-18",
-   "deadline": "2026-12-26T18:00:00+09:00",
-   "announce": "2027년 1월 중 개인 우편 발송·단체 구청 방문 수령",
-   "url": "https://form.naver.com/response/84wCDecTLX6",
-   "applyUrl": "https://form.naver.com/response/84wCDecTLX6",
-   "conditions": [
-    "네이버폼 약 2분",
-    "로그인 없이 참여",
-    "성명·연락처·주소 입력·개인정보 동의"
-   ],
-   "note": "2027년 새해 소원과 광산구에 대한 바람을 남기는 이벤트입니다."
-  },
-  {
    "id": "moef-polarization-policy-contest-2026",
    "title": "양극화 완화 정책제안 공모",
    "org": "재정경제부",
@@ -1212,26 +1172,6 @@
     "로그인 없이 참여"
    ],
    "note": "12월 뉴스레터에 소개된 9개 지원사업 중 BEST 1곳을 투표합니다."
-  },
-  {
-   "id": "sahakjaeum-homepage-survey-2026",
-   "title": "2026년 사학연금 홈페이지 설문 조사",
-   "org": "사립학교교직원연금공단(사학연금)",
-   "category": "survey",
-   "region": "전국",
-   "prize": "CU 모바일상품권 5,000원권 100명 추첨",
-   "target": "누구나(가입자·교직원이 아니어도 응답 가능)",
-   "startDate": "2026-12-15",
-   "deadline": "2026-12-26T23:59:00+09:00",
-   "announce": "2026-12-29 홈페이지 공지·개별 안내",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ/viewform",
-   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ/viewform",
-   "conditions": [
-    "구글폼 약 5분",
-    "구글 계정 로그인 필요",
-    "응답 확인용 문항 포함"
-   ],
-   "note": "대문페이지·대표 홈페이지 개편을 앞두고 이용 형태와 첫 화면 인상을 묻는 설문입니다."
   },
   {
    "id": "gunsan-pr-channel-survey-2026",
@@ -1474,6 +1414,208 @@
     "이름·연락처 입력·개인정보 동의"
    ],
    "note": "외국인투자유치 역대 최대 실적 기념 보물찾기입니다. 1인 1회."
+  },
+  {
+   "id": "ulsan-police-pr-survey-2026",
+   "title": "2027년 울산경찰 홍보 활동을 위한 인식도 설문조사",
+   "org": "울산경찰청",
+   "category": "survey",
+   "region": "울산(타지역도 응답 가능)",
+   "prize": "경찰차 레고 10명·롤린더 달력 20명 추첨",
+   "target": "누구나(울산 외 지역도 응답 가능)",
+   "startDate": "2026-12-14",
+   "deadline": "2026-12-27T23:59:00+09:00",
+   "announce": "2027-01 중 개별 연락",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdH4o6PAso4q4MoyLq2t8rBkcs0Mj0KF-jJQVKVrYJ18YCHhw/viewform",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdH4o6PAso4q4MoyLq2t8rBkcs0Mj0KF-jJQVKVrYJ18YCHhw/viewform",
+   "conditions": [
+    "구글폼 본문 7문항+통계 4문항 약 4분",
+    "로그인 없이 참여",
+    "연락처 입력·개인정보 동의(경품 응모 시)"
+   ],
+   "note": "울산경찰 홍보 콘텐츠의 유익성, 선호하는 형식과 주로 접한 매체, 2027년에 중점적으로 알려야 할 치안 분야와 개선점을 묻습니다."
+  },
+  {
+   "id": "kotsa-ts-magazine-survey-2026-h2",
+   "title": "<TS매거진> 2026년 하반기 만족도 조사",
+   "org": "한국교통안전공단(TS매거진)",
+   "category": "survey",
+   "region": "전국",
+   "prize": "커피 교환권 50명 추첨",
+   "target": "누구나",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "announce": "발표일 미정(개별 안내)",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform",
+   "conditions": [
+    "구글폼 12문항 약 3분",
+    "로그인 없이 참여",
+    "이름·이메일 입력(구글 정책상 gmail 주소로는 응모 불가)"
+   ],
+   "note": "TS매거진 가을호·겨울호의 만족도와 개선 의견을 묻는 설문입니다. 경품은 이메일로 발송됩니다."
+  },
+  {
+   "id": "gwangju-baekbeom-quiz-2026-12",
+   "title": "2026년 12월 광주백범기념관 이달의 나라사랑 퀴즈",
+   "org": "광주백범기념관",
+   "category": "survey",
+   "region": "전국",
+   "prize": "모바일 문화상품권 5,000원 10명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-01",
+   "deadline": "2026-12-31T12:00:00+09:00",
+   "announce": "2026-12-31 12:00 이후 발표",
+   "url": "https://gjkimkoo.or.kr/theme/actstyle/html/sub5/01.php",
+   "applyUrl": "https://gjkimkoo.or.kr/theme/actstyle/html/sub5/01.php",
+   "conditions": [
+    "홈페이지 3문항 주관식 정답 입력",
+    "이름·연락처 입력·자동등록방지 문자 입력",
+    "로그인 없이 참여"
+   ],
+   "note": "정답: ①전상엽 ②김옥균 ③평화의 소녀상. 마감은 12-31 정오 12시입니다."
+  },
+  {
+   "id": "namhae-rainbow-observatory-naming-2026",
+   "title": "남해군 레인보우전망대 새 명칭 공모",
+   "org": "남해군",
+   "category": "survey",
+   "region": "전국",
+   "prize": "남해사랑상품권 '화전' 최우수 50만원 1명·최종심사대상 5만원 9명",
+   "target": "전 국민(1인 1개)",
+   "startDate": "2026-12-10",
+   "deadline": "2026-12-31T17:00:00+09:00",
+   "announce": "2027-02 중 남해군 누리집 게시·개별 통지",
+   "url": "https://form.naver.com/response/GvI8lpEMbDA",
+   "applyUrl": "https://form.naver.com/response/GvI8lpEMbDA",
+   "conditions": [
+    "10자 이내 새 명칭과 설명 제출",
+    "네이버폼(로그인 없이 참여)",
+    "성명·생년월일·연락처·주소 입력"
+   ],
+   "note": "설천면 노량리 레인보우전망대(남해대교·노량 일대 조망)의 새 이름을 짓는 공모입니다. 온라인 선호도 조사와 상표권 검토로 10건을 고른 뒤 심사위원회가 최종 선정합니다. 공고상 마감은 18:00, 네이버폼 종료는 17:00입니다."
+  },
+  {
+   "id": "biff-hall-survey-2026-performance",
+   "title": "2026년 영화의전당 고객만족도조사(공연)",
+   "org": "영화의전당",
+   "category": "survey",
+   "region": "부산",
+   "prize": "영화의전당 영화 관람권 1인 2매 10명 추첨",
+   "target": "누구나('경험없음' 선택지 있음)",
+   "startDate": "2026-12-16",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "announce": "2027-01~02 중 개별 연락",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgcLGkQFIB6QqM_PeHbMbJ-g0GcEgwdug7zZ8LlI04kPlBEg/viewform",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdgcLGkQFIB6QqM_PeHbMbJ-g0GcEgwdug7zZ8LlI04kPlBEg/viewform",
+   "conditions": [
+    "구글폼 고객만족도 조사 약 7분",
+    "'경험없음' 선택지 있어 미관람도 응답 가능",
+    "로그인 없이 참여",
+    "이름·연락처 입력·개인정보 동의"
+   ],
+   "note": "영화의전당 공연 프로그램 고객만족도 조사입니다. 영화 편과 별도 폼으로 각각 응모할 수 있습니다."
+  },
+  {
+   "id": "biff-hall-survey-2026-movie",
+   "title": "2026년 영화의전당 고객만족도조사(영화)",
+   "org": "영화의전당",
+   "category": "survey",
+   "region": "부산",
+   "prize": "영화의전당 영화 관람권 1인 2매 10명 추첨",
+   "target": "누구나('경험없음' 선택지 있음)",
+   "startDate": "2026-12-16",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "announce": "2027-01~02 중 개별 연락",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMjzmL66Z3vO3APTSeDnKCiEl3rDqbVsMhW_eD1CnYf5o5SQ/viewform",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdMjzmL66Z3vO3APTSeDnKCiEl3rDqbVsMhW_eD1CnYf5o5SQ/viewform",
+   "conditions": [
+    "구글폼 고객만족도 조사 약 7분",
+    "'경험없음' 선택지 있어 미이용도 응답 가능",
+    "로그인 없이 참여",
+    "이름·연락처 입력·개인정보 동의"
+   ],
+   "note": "영화의전당 영화 프로그램 고객만족도 조사입니다. 공연 편과 별도 폼으로 각각 응모할 수 있습니다."
+  },
+  {
+   "id": "fruitlove-webzine-emoji-quiz-2026-12",
+   "title": "12월 <사랑의열매> 웹진 이모지 퀴즈",
+   "org": "사회복지공동모금회(사랑의열매)",
+   "category": "survey",
+   "region": "전국",
+   "prize": "커피 기프티콘 5명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-01",
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "announce": "2027-01-08 당첨자 발표",
+   "url": "https://nanumnews.or.kr/event/event.html",
+   "applyUrl": "https://nanumnews.or.kr/event/event.html",
+   "conditions": [
+    "웹진 이벤트 페이지에서 이모지 ‘ㅌㄹ’의 연상 단어 정답 입력",
+    "이름·휴대전화번호 입력",
+    "로그인 없이 참여"
+   ],
+   "note": "12월호 '나눔학개론' 코너(희망의 크리스마스 트리 기사)가 힌트입니다. 정답: 트리."
+  },
+  {
+   "id": "cheonan-heungtaryeong-character-2026",
+   "title": "[이벤트] 천안흥타령관 캐릭터 이름을 지어줄래?",
+   "org": "천안흥타령관(천안박물관)",
+   "category": "survey",
+   "region": "충남 천안",
+   "prize": "배달의민족 상품권 2만원권 2명·화제의 토스트 상품권 5,000원권 20명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-11",
+   "deadline": "2027-01-01T00:30:00+09:00",
+   "announce": "발표일 미정",
+   "url": "https://form.naver.com/response/8CLfitHlb5c",
+   "applyUrl": "https://form.naver.com/response/8CLfitHlb5c",
+   "conditions": [
+    "네이버폼에서 두 캐릭터 이름 작성",
+    "전화번호 입력·개인정보 제3자 제공 동의",
+    "인스타그램 팔로우는 선택(당첨 확률 UP)",
+    "로그인 없이 참여"
+   ],
+   "note": "천안흥타령관 마스코트 두 캐릭터의 이름을 짓는 이벤트입니다. 1인 1회."
+  },
+  {
+   "id": "hug-vision-strategy-survey-2026",
+   "title": "[HUG] 대국민 비전·전략 인지도 설문조사",
+   "org": "주택도시보증공사(HUG)",
+   "category": "survey",
+   "region": "전국",
+   "prize": "스타벅스 아메리카노 Tall 2잔 모바일 쿠폰 50명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-25",
+   "deadline": "2027-01-08T23:59:00+09:00",
+   "announce": "발표일 미정",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScgSVZiAuQOa5H44zxdcx5tj3K1AKP8kQZYl67k1FlW9zwoCQ/viewform",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLScgSVZiAuQOa5H44zxdcx5tj3K1AKP8kQZYl67k1FlW9zwoCQ/viewform",
+   "conditions": [
+    "구글폼 14문항(1~10점 척도·객관식 위주)",
+    "로그인 없이 참여",
+    "경품 지급용 인스타그램 아이디 입력"
+   ],
+   "note": "HUG의 비전·전략에 대한 국민 인지도를 묻는 설문입니다."
+  },
+  {
+   "id": "independence-hall-webzine-442-quiz-2026",
+   "title": "[독립기념관] 웹진 2026 Vol.442 겨울호 — 독립 타임라인을 맞혀라!",
+   "org": "독립기념관",
+   "category": "survey",
+   "region": "전국",
+   "prize": "커피 기프티콘 10명 추첨",
+   "target": "누구나",
+   "startDate": "2026-12-21",
+   "deadline": "2027-01-22T23:30:00+09:00",
+   "announce": "2027-01-25 발표",
+   "url": "https://form.naver.com/response/JF5JNqldAvq",
+   "applyUrl": "https://form.naver.com/response/JF5JNqldAvq",
+   "conditions": [
+    "네이버폼 익명 응답(로그인 없이 참여)",
+    "사건 연도순 정렬 1문항",
+    "성함·연락처 입력·개인정보 동의"
+   ],
+   "note": "정답: ②-③-① (2·8 독립선언 1919 → 신규식·쑨원 회담 1921 → 이봉창 의거 1932)."
   }
  ]
 }

@@ -17,7 +17,7 @@ assets/style.css    스타일 (라이트/다크)
 assets/app.js       events.json 을 읽어 카드 렌더링
 data/events.json    이벤트 데이터 (이 파일만 갱신하면 됨)
 scripts/validate_events.py  데이터 검사 (선택)
-sitemap.xml, robots.txt
+sitemap.xml, robots.txt, ads.txt  (ads.txt 사본 — AdSense가 읽는 파일은 도메인 루트 https://jjhh7777.github.io/ads.txt)
 .nojekyll           GitHub Pages 가 Jekyll 처리를 건너뛰게 함
 ```
 
@@ -78,5 +78,6 @@ git push origin main
 
 ## 개인정보
 
-사이트는 방문자 정보를 수집하지 않습니다(쿠키·분석 도구 없음).
+사이트는 이름·연락처 같은 방문자 개인정보를 받지 않습니다.
+방문 통계는 Google Analytics 4로 집계하고, 광고는 Google AdSense로 게재합니다.
 자세한 내용은 `privacy.html`.
